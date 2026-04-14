@@ -1,5 +1,5 @@
-[
-    {
+
+    {#EXTM3U
         "slug": "los-simpson-247",
         "nombre": "Los Simpson 24/7",
         "descripcion": "Transmisiones en vivo de Los Simpson 24/7",
@@ -52,6 +52,7 @@
         ]
     },
     {
+#EXTINF
         "slug": "tn",
         "nombre": "TN",
         "descripcion": "Transmisiones en vivo de TN",
